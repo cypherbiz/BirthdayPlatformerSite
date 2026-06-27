@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎁</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Transition overlay -->
+<div id="transition-overlay"></div>
+
+<!-- ═══ LANDING ═══ -->
+<div class="screen" id="landing">
+  <div class="landing-stars" id="landing-stars"></div>
+  <div class="landing-content">
+    <div class="landing-title">Happy Birthday<br><span style="color:var(--pink);font-size:0.7em">✿ Sunshine ✿</span></div>
+    <div class="landing-chars" id="landing-chars"></div>
+    <div class="landing-subtitle">Here's a tiny world made just for you,<br>full of gifts and memories 🎀</div>
+    <button class="pixel-btn" onclick="startAdventure()">▶ Jump in !</button>
+  </div>
+</div>
+
+<!-- ═══ LETTER ═══ -->
+<div class="screen hidden" id="letter-screen">
+  <div class="letter-wrap" id="letter-wrap">
+    <div class="letter-deco" style="top:12px;left:16px">✿</div>
+    <div class="letter-deco" style="top:12px;right:16px;animation-delay:1s">★</div>
+    <div class="letter-deco" style="bottom:12px;left:16px;animation-delay:2s">♡</div>
+    <div class="letter-deco" style="bottom:12px;right:16px;animation-delay:0.5s">✦</div>
+    <div class="letter-title" id="letter-title">✉ A Letter For You ✉</div>
+    <div class="letter-body" id="letter-body"><span class="cursor-blink"></span></div>
+    <div class="letter-sign" id="letter-sign"></div>
+    <div class="letter-btn-row"><button class="pixel-btn" id="letter-btn" onclick="onLetterContinue()">Continue ▶</button></div>
+  </div>
+</div>
+
+<!-- ═══ GAME ═══ -->
+<div class="screen hidden" id="game-screen" style="display:none">
+  <canvas id="game-canvas"></canvas>
+</div>
+
+<!-- ═══ UI OVERLAY ═══ -->
+<div id="ui-overlay" style="display:none">
+  <div class="ui-topleft">
+    <div id="ui-level">Level 1: Lilac Meadow</div>
+    <div class="gift-count" id="ui-gifts">🎁 Gifts 0/3</div>
+  </div>
+  <div class="ui-topright">
+    ★ Controls<br>
+    ← → move<br>
+    W/↑ jump<br>
+    E open<br>
+    Esc close
+  </div>
+  <div class="hint-bar" id="hint-bar">Find all the gifts and reach the door</div>
+</div>
+
+<!-- ═══ GIFT POPUP ═══ -->
+<div id="popup-overlay">
+  <div class="popup-card">
+    <div class="popup-icon" id="popup-icon">🎁</div>
+    <div class="popup-title" id="popup-title">A Gift!</div>
+    <div class="popup-text" id="popup-text">...</div>
+    <div class="popup-actions">
+      <a class="pixel-btn popup-link" id="popup-link" href="#" target="_blank" rel="noopener noreferrer" hidden>🎁 ↗</a>
+      <button class="pixel-btn popup-close" onclick="closePopup()">Close ✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ENDING ═══ -->
+<div class="screen hidden" id="ending-screen">
+  <div class="hearts-rain" id="hearts-rain"></div>
+  <div class="ending-content">
+    <div class="ending-chars" id="ending-chars"></div>
+    <div class="ending-letter">
+      <div class="ending-title">🎀 Happy Birthday Sunshine 🎀</div>
+      <div class="ending-body" id="ending-body"><span class="cursor-blink"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MOBILE CONTROLS ═══ -->
+<div id="mobile-controls">
+  <div class="mobile-btn" id="btn-left">◀</div>
+  <div class="mobile-btn" id="btn-right">▶</div>
+  <div class="mobile-btn" id="btn-jump">▲</div>
+  <div class="mobile-btn" id="btn-interact">E</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
